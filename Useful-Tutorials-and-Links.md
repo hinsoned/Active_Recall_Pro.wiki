@@ -14,3 +14,5 @@
 1. Bootstrap. open source CSS Framework used in the main tutorial:https://www.youtube.com/watch?v=eow125xV5-c Home page: https://getbootstrap.com/
 2. Flask-Admin https://flask-admin.readthedocs.io/en/latest/
 3. Flask Documentation: https://flask.palletsprojects.com/en/3.0.x/
+4. Flask tutorial https://flask.palletsprojects.com/en/3.0.x/tutorial/
+5. Flask Quickstart https://flask.palletsprojects.com/en/3.0.x/quickstart/
