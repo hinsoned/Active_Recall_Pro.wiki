@@ -1,5 +1,5 @@
-# Role: main.py 
-- launches the app by importing the create_app function from the website package, __init__.py specifically, and running it.
+# Role: 
+- main.py launches the app by importing the create_app function from the website package, __init__.py specifically, and running it.
 
 ## import sys
 - This import exists purely to print out the directories python searches when finding modules to import. This is for debugging help.
