@@ -61,6 +61,8 @@ with app.app_context():
 ### login_manager
 - login_manager = LoginManager(): creates an instance of LoginManager. 
 - login_manager.login_view = 'auth.login': This specifies the view (route) that is used for logging in users. If a user tries to access a protected route and is not authenticated, they should be redirected to this view (auth.login in this case) to log in. The string 'auth.login' matches the endpoint name of the login view in the auth blueprint.
+- login_manager.init_app(app): This connects the login_manager instance to the Flask application. 
+- User.query.get(int(id)): Whenever the application code or a template accesses current_user (a global proxy provided by Flask-Login), Flask-Login invokes the load_user function to ensure current_user is set to the correct User object.
 ```python
 login_manager = LoginManager()
 login_manager.login_view = 'auth.login'
