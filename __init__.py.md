@@ -60,7 +60,7 @@ with app.app_context():
 
 ### login_manager
 -
-```
+```python
         login_manager = LoginManager()
         login_manager.login_view = 'auth.login'
         login_manager.init_app(app)
