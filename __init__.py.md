@@ -7,3 +7,11 @@
 db = SQLAlchemy()
 DB_NAME = "database.db"
 ```
+
+## def create__app():
+- Generates an instance of the Flask class called app. The argument is the name of the application's module or package. As __init__.py is in a package, __name__ will be the name of the package or, in this case, 'website'.
+```python
+app = Flask(__name__)
+```
+
+## 
