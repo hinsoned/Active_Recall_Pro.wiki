@@ -45,7 +45,15 @@ app.register_blueprint(auth, url_prefix='/')
 ```
 
 ### from .models import User
--
+- Imports the User model from the models.py file. Models are classes that represent the structure of the database.
 ```python
 from .models import User
+```
+
+### app_context
+- In Flask, certain operations, such as interacting with the database, need to be performed within the context of a specific application instance. This is because Flask applications can be modular, and there could be multiple instances of the application running simultaneously. Flask uses a context to keep track of which application instance is currently active. The app.app_context() method is used to manually push an application context onto the context stack. When this context is active, Flask knows which application instance is currently handling requests.
+- db.create() is going to create all of the models registered to that db name in 
+```python
+with app.app_context():
+        db.create_all()
 ```
