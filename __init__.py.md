@@ -72,3 +72,9 @@ login_manager.init_app(app)
 def load_user(id):
         return User.query.get(int(id))
 ```
+
+### return app
+- The create_app function returns the configured Flask application instance to main.py.
+```python
+return app
+```
