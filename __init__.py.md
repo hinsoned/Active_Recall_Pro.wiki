@@ -52,8 +52,23 @@ from .models import User
 
 ### app_context
 - In Flask, certain operations, such as interacting with the database, need to be performed within the context of a specific application instance. This is because Flask applications can be modular, and there could be multiple instances of the application running simultaneously. Flask uses a context to keep track of which application instance is currently active. The app.app_context() method is used to manually push an application context onto the context stack. When this context is active, Flask knows which application instance is currently handling requests.
-- db.create() is going to create all of the models registered to that db name in 
+- db.create_all(): When you define models with db.Model, SQLAlchemy automatically binds these models to the metadata associated with the db object. The db.create_all() method uses this metadata to generate the necessary SQL commands to create the tables in the database.
 ```python
 with app.app_context():
         db.create_all()
+```
+
+### login_manager
+-
+```
+        login_manager = LoginManager()
+        login_manager.login_view = 'auth.login'
+        login_manager.init_app(app)
+
+        #this finds the primary key for the user (the id)
+        @login_manager.user_loader
+        def load_user(id):
+                return User.query.get(int(id))
+
+        return app
 ```
