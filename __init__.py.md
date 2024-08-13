@@ -59,16 +59,14 @@ with app.app_context():
 ```
 
 ### login_manager
--
+- login_manager = LoginManager(): creates an instance of LoginManager. 
+- login_manager.login_view = 'auth.login': This specifies the view (route) that is used for logging in users. If a user tries to access a protected route and is not authenticated, they should be redirected to this view (auth.login in this case) to log in. The string 'auth.login' matches the endpoint name of the login view in the auth blueprint.
 ```python
-        login_manager = LoginManager()
-        login_manager.login_view = 'auth.login'
-        login_manager.init_app(app)
+login_manager = LoginManager()
+login_manager.login_view = 'auth.login'
+login_manager.init_app(app)
 
-        #this finds the primary key for the user (the id)
-        @login_manager.user_loader
-        def load_user(id):
-                return User.query.get(int(id))
-
-        return app
+@login_manager.user_loader
+def load_user(id):
+        return User.query.get(int(id))
 ```
