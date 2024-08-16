@@ -33,3 +33,5 @@
 - Secret Key (as seen in __init__py): (From the flask website) A secret key that will be used for securely signing the session cookie and can be used for any other security related needs by extensions or your application. It should be a long random bytes or str.
 
 - __pyache__ : When you run a Python script, the Python interpreter compiles it into bytecode. This bytecode is a lower-level, platform-independent representation of your source code. If Python had to compile your scripts every time you ran them, it would slow things down. Instead, it stores the compiled bytecode in the __pycache__ directory. The next time you run your script, Python can skip the compilation step if the bytecode is already up-to-date
+
+- The DOM (Document Object Model): https://www.youtube.com/watch?v=KShnPYN-voI
