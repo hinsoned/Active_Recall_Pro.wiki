@@ -34,4 +34,4 @@
 
 - __pyache__ : When you run a Python script, the Python interpreter compiles it into bytecode. This bytecode is a lower-level, platform-independent representation of your source code. If Python had to compile your scripts every time you ran them, it would slow things down. Instead, it stores the compiled bytecode in the __pycache__ directory. The next time you run your script, Python can skip the compilation step if the bytecode is already up-to-date
 
-- The DOM (Document Object Model): https://www.youtube.com/watch?v=KShnPYN-voI
+- The DOM (Document Object Model): The web browser constructs the DOM when it loads an HTML element. https://www.youtube.com/watch?v=KShnPYN-voI
