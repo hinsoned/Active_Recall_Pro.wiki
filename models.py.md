@@ -24,3 +24,14 @@ class User(db.Model, UserMixin):
     flashcards = db.relationship('Flashcard', backref='user')
     decks = db.relationship('Deck', backref='user')
 ```
+
+## The Deck Model
+-
+```python
+class Deck(db.Model):
+    id = db.Column(db.Integer, primary_key=True)
+    name = db.Column(db.String(100), nullable=False)
+    date = db.Column(db.DateTime(timezone=True), default=func.now())
+    user_id = db.Column(db.Integer, db.ForeignKey('user.id'))
+    flashcards = db.relationship('Flashcard', backref='deck')
+```
