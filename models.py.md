@@ -1,5 +1,6 @@
 # Role:
 - The models.py file defines the database schema for the app, which includes the structure of the User, Deck, and Flashcard tables. Each of these classes is a model representing a table in the database, with attributes corresponding to the table's columns.
+- Note that when you define a column as Integer and primary_key=True in SQLAlchemy, SQLite treats this column as an AUTOINCREMENT primary key by default. This means that SQLite will automatically generate a unique value for the id column for each new record inserted into the table. That's why I do not address creating values for this field elsewhere in the code.
 
 ## imports
 - The db object defined in __init__.py is imported as it is neeeded for all of the models. 
