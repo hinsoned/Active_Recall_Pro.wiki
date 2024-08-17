@@ -36,4 +36,6 @@
 
 - The DOM (Document Object Model): The web browser constructs the DOM when it loads an HTML element. https://www.youtube.com/watch?v=KShnPYN-voI
 
+- DOM manipulation: https://www.youtube.com/watch?v=y17RuWkWdn8
+
 - Fetch: https://www.youtube.com/watch?v=cuEtnrL9-H0&t=82s
